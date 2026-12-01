@@ -1,0 +1,200 @@
+.ftp {
+  min-height: 100vh;
+  padding-bottom: 88px;
+  background: #f6f3ee;
+  color: #12122a;
+  font-family: 'Poppins', sans-serif;
+}
+
+.ftp-header,
+.ftp-gallery {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding-right: 24px;
+  padding-left: 24px;
+}
+
+.ftp-header {
+  padding-top: 48px;
+  padding-bottom: 38px;
+}
+
+.ftp-back {
+  display: inline-block;
+  margin-bottom: 34px;
+  border-bottom: 1px solid rgba(18, 18, 42, 0.4);
+  color: #12122a;
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.ftp-back:hover {
+  border-color: #007bff;
+  color: #007bff;
+}
+
+.ftp-kicker {
+  margin-bottom: 8px;
+  color: #007bff;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.25rem;
+  font-style: italic;
+  font-weight: 600;
+}
+
+.ftp-title {
+  margin: 0;
+  color: #12122a;
+  font-size: clamp(2.8rem, 8vw, 6rem);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.05em;
+}
+
+.ftp-intro {
+  max-width: 650px;
+  margin-top: 18px;
+  color: #475467;
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.ftp-expiry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  margin-top: 28px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(18, 18, 42, 0.16);
+  color: #475467;
+  font-size: 0.82rem;
+}
+
+.cd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.cd-unit {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.cd-unit b {
+  color: #12122a;
+  font-size: 1rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.cd-unit span {
+  color: #475467;
+  font-size: 0.65rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.ftp-grid {
+  columns: 3;
+  column-gap: 22px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.ftp-grid li {
+  margin-bottom: 22px;
+  break-inside: avoid;
+}
+
+.ftp-photo {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  cursor: zoom-in;
+  text-align: left;
+}
+
+.ftp-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: opacity 220ms ease;
+}
+
+.ftp-photo:hover img {
+  opacity: 0.9;
+}
+
+.ftp-photo:focus-visible {
+  outline: 2px solid #007bff;
+  outline-offset: 4px;
+}
+
+.ftp-caption,
+.ftp-status {
+  display: block;
+  margin-top: 9px;
+  color: #475467;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.ftp-status {
+  margin-top: 4px;
+  color: #747b87;
+  font-size: 0.72rem;
+}
+
+.ftp-empty {
+  padding: 40px 0;
+  color: #475467;
+  text-align: center;
+}
+
+.ftp-lightbox-status {
+  color: #ffffffb3;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 900px) {
+  .ftp-grid {
+    columns: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .ftp {
+    padding-bottom: 60px;
+  }
+
+  .ftp-header,
+  .ftp-gallery {
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
+  .ftp-header {
+    padding-top: 36px;
+  }
+
+  .ftp-back {
+    margin-bottom: 26px;
+  }
+
+  .ftp-grid {
+    columns: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ftp-photo img {
+    transition: none;
+  }
+}

@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import CircularGallery from "../Components/CircularGallery";
+import CircularGallery from "./CircularGallery";
 
 /* ------------------------------------------------------------
    HOW TO ADD A CAPTION

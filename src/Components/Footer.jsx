@@ -1,5 +1,6 @@
 import React from "react";
-import TikTokIcon from "../Components/TikTokIcon";
+import { Link } from "react-router-dom";
+import TikTokIcon from "./TikTokIcon";
 
 const Footer = () => {
   return (
@@ -50,13 +51,14 @@ const Footer = () => {
         <div className="footer-col">
           <h4 className="footer-col-title">Quick Links</h4>
           <ul className="footer-links">
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About Us</a></li>
-            <li><a href="#">Units</a></li>
-            <li><a href="#">Sermons</a></li>
-            <li><a href="#">Events</a></li>
-            <li><a href="#">Give Online</a></li>
-            <li><a href="#">Contact Us</a></li>
+            <li><Link to="/">Home</Link></li>
+            <li><Link to="/about">About Us</Link></li>
+            <li><Link to="/units">Units</Link></li>
+            <li><Link to="/sermons">Sermons</Link></li>
+            <li><Link to="/events">Events</Link></li>
+            <li><Link to="/gallery">Gallery</Link></li>
+            <li><Link to="/first-timers">First Timers</Link></li>
+            <li><Link to="/contact">Contact Us</Link></li>
           </ul>
         </div>
 

@@ -1,0 +1,166 @@
+.pgh {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  width: 100%;
+  min-height: 94vh;
+  min-height: 94svh;
+  overflow: hidden;
+  background: #12122a;
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+}
+
+.pgh-images {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0;
+}
+
+.pgh-image {
+  min-width: 0;
+  height: 100%;
+  overflow: hidden;
+  animation: pgh-photo-in 700ms ease-out both;
+}
+
+.pgh-image:nth-child(2) {
+  animation-delay: 100ms;
+}
+
+.pgh-image:nth-child(3) {
+  animation-delay: 200ms;
+}
+
+.pgh-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.pgh-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: rgba(8, 11, 20, 0.2);
+  pointer-events: none;
+}
+
+.pgh-content {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  justify-self: center;
+  width: min(100%, 1120px);
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.pgh-title {
+  max-width: 100%;
+  margin: 0;
+  color: #ffffff;
+  font-size: clamp(3.2rem, 9.5vw, 8.6rem);
+  font-weight: 800;
+  line-height: 0.96;
+  letter-spacing: -0.06em;
+  text-wrap: balance;
+  animation: pgh-copy-in 650ms ease-out both;
+}
+
+.pgh-description {
+  max-width: 680px;
+  margin: 26px 0 0;
+  color: #ffffff;
+  font-size: clamp(1rem, 1.8vw, 1.2rem);
+  line-height: 1.7;
+  text-wrap: balance;
+  animation: pgh-copy-in 650ms 120ms ease-out both;
+}
+
+.pgh-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  margin-top: 30px;
+  padding: 14px 24px;
+  border: 1px solid #ffffff;
+  background: #ffffff;
+  color: #12122a;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 180ms ease, color 180ms ease;
+  animation: pgh-copy-in 650ms 220ms ease-out both;
+}
+
+.pgh-cta:hover {
+  background: transparent;
+  color: #ffffff;
+}
+
+.pgh-cta:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 4px;
+}
+
+@keyframes pgh-photo-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes pgh-copy-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 760px) {
+  .pgh {
+    min-height: 90vh;
+    min-height: 90svh;
+  }
+
+  .pgh-content {
+    padding: 36px 20px;
+  }
+
+  .pgh-title {
+    font-size: clamp(2.75rem, 11.5vw, 4.2rem);
+  }
+
+  .pgh-description {
+    max-width: 540px;
+    margin-top: 20px;
+    font-size: 1rem;
+  }
+
+  .pgh-cta {
+    min-height: 48px;
+    margin-top: 24px;
+    padding: 12px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pgh-image,
+  .pgh-title,
+  .pgh-description,
+  .pgh-cta {
+    transition: none;
+    animation: none;
+  }
+}

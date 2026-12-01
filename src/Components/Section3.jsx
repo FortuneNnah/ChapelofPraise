@@ -1,5 +1,5 @@
 import React from "react";
-import ArrowIcon from "../Components/ArrowIcon";
+import ArrowIcon from "./ArrowIcon";
 import './Section.css';
 
 /* ------------------------------------------------------------

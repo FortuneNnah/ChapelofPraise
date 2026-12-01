@@ -1,15 +1,16 @@
 import React, { useEffect } from "react";
 import "./App.css";
 import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom";
-import { Header } from "./Pages/Herosection";
-import Herosection from "./Pages/Herosection";
+import Header from "./Components/Header";
+import Home from "./Pages/Home";
 import AboutUs from "./Pages/About";
 import ContactUs from "./Pages/Contact";
 import Unit from "./Pages/Unit";
 import Sermon from "./Pages/Sermon";
-import Section3 from "./Pages/Section3";
-import Gallery from "./Pages/Gallery";
-import Footer from "./Pages/Footer";
+import Events from "./Pages/Events";
+import PhotoGallery from "./Pages/PhotoGallery";
+import FirstTimerPhotos from "./Pages/FirstTimerPhotos";
+import Footer from "./Components/Footer";
 
 function ScrollToTop() {
   const { key } = useLocation();
@@ -27,13 +28,14 @@ function App() {
       <ScrollToTop />
       <Header />
       <Routes>
-        <Route path="/" element={<Herosection />} />
+        <Route path="/" element={<Home />} />
         <Route path="/About" element={<AboutUs />} />
         <Route path="/contact" element={<ContactUs />} />
         <Route path="/units" element={<Unit />} />
         <Route path="/sermons" element={<Sermon />} />
-        <Route path="/events" element={<Section3 />} />
-        <Route path="/gallery" element={<Gallery />} />
+        <Route path="/events" element={<Events />} />
+        <Route path="/gallery" element={<PhotoGallery />} />
+        <Route path="/first-timers" element={<FirstTimerPhotos />} />
       </Routes>
       <Footer />
     </Router>

@@ -1,0 +1,36 @@
+# Runs every day and removes first-timer photos older than one month.
+# It commits the change, which makes Netlify rebuild the site automatically.
+name: Remove expired first-timer photos
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # every day at 03:00 UTC
+  workflow_dispatch: # also lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  prune:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Remove expired photos
+        run: node scripts/prune-first-timers.mjs
+
+      - name: Commit the removal
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            git config user.name "first-timers-bot"
+            git config user.email "first-timers-bot@users.noreply.github.com"
+            git add -A
+            git commit -m "Remove expired first-timer photos"
+            git push
+          else
+            echo "No changes to commit."
+          fi
