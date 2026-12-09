@@ -19,7 +19,7 @@ const Section2 = () => {
       <div className="family-inner">
         {/* Now an h2: the hero already has the page's one h1 */}
         <h2 id="family-headline" className="family-headline">
-          We are a more than a <span className="family-accent">community</span>, We are:
+          We are a more than a <span className="family-accent">church</span>, We are:
         </h2>
 
         <div className="family-layout">
