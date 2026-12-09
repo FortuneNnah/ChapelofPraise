@@ -36,7 +36,7 @@ function autoBind(instance) {
 }
 
 const DEFAULT_FONT = 'bold 30px poppins';
-const DEFAULT_FONT_URL = 'https://fonts.googleapis.com/css2?family=poppins:wght@400;700&display=swap';
+// const DEFAULT_FONT_URL = 'https://fonts.googleapis.com/css2?family=poppins:wght@400;700&display=swap';
 
 function deriveFontFamilyFromUrl(url) {
   const fileName = (url.split('/').pop() || 'custom-font').split('?')[0];

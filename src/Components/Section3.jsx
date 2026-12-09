@@ -1,5 +1,6 @@
 import React from "react";
 import ArrowIcon from "./ArrowIcon";
+import { Link } from "react-router-dom";
 import './Section.css';
 
 /* ------------------------------------------------------------
@@ -27,9 +28,9 @@ const Section3 = () => {
             community.
           </p>
 
-          <div className="encounter-action">
-            <ArrowIcon />
-          </div>
+          <Link to="/about" className="encounter-action">
+            More about us <ArrowIcon />
+          </Link>
         </div>
 
         <div className="encounter-gallery">

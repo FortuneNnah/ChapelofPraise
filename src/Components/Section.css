@@ -395,7 +395,24 @@
 }
 
 .encounter-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   margin-top: 26px;
+  color: #007BFF;
+  font-weight: 700;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.encounter-action:hover {
+  color: #0465cc;
+}
+
+.encounter-action:focus-visible {
+  outline: 2px solid #007BFF;
+  outline-offset: 4px;
+  border-radius: 4px;
 }
 
 /* ---------- Gallery collage ---------- */
